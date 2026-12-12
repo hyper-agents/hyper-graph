@@ -231,6 +231,8 @@ Asset taxonomy не требует, чтобы каждый asset type жест�
 - runtime materialization policy;
 - version resolution algorithm.
 
+Ручной режим подключения ассета к проекту, формы его материализации в проекте и provenance цепочек между репозиториями описывает [`asset-connection.md`](asset-connection.md); автоматизация этих шагов остаётся за Agent Asset Manager.
+
 ## Связь с другими документами
 
 Этот документ нужно читать вместе с:

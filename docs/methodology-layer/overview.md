@@ -134,6 +134,7 @@ Environment-facing runtime должен рассматриваться как `R
 - `docs/methodology-layer/component-architecture.md` — component-level архитектура первой итерации, boundaries и основной materialization flow
 - `docs/methodology-layer/asset-taxonomy-and-composition-model.md` — asset types, composition packs и свободная композиция reusable assets
 - `docs/methodology-layer/agent-asset-manager.md` — architecture intent будущего Agent Asset Manager, который совмещает package-management и project environment-management responsibilities
+- `docs/methodology-layer/asset-connection.md` — принцип подключения ассетов к проекту в ручном режиме (до инструмента): формы подключения, pointer-записи и provenance цепочки между репозиториями на примерах methodology_layer и песочницы
 - `docs/methodology-layer/asset-environment-project-manager.md` — project-local installed asset environment, materialization, drift detection and reconcile responsibilities
 - `docs/methodology-layer/assets/knowledge-lifecycle/documentation-lifecycle-layers.md` — concrete `knowledge-lifecycle asset` `document-driven-development` и его three-layer documentation flow
 - `docs/methodology-layer/assets/project-context-entry-system/index.md` — concrete `project-context-entry-system asset` и reusable package для `AGENTS.md`, `project/` files и entry-point templates
@@ -189,6 +190,7 @@ Environment-facing runtime должен рассматриваться как `R
 - `component-architecture.md` отвечает только за состав компонентов системы, их boundaries и основной runtime flow первой итерации;
 - `asset-taxonomy-and-composition-model.md` отвечает только за типы reusable assets, composition packs и модель свободной композиции;
 - `agent-asset-manager.md` отвечает только за границы будущего Agent Asset Manager как единой software system с разделенными package-management and environment-management responsibilities;
+- `asset-connection.md` отвечает только за ручной режим подключения ассетов к проекту до инструмента: формы подключения, pointer-записи, материализация экземпляра и provenance цепочки между репозиториями;
 - `asset-environment-project-manager.md` отвечает только за project-local installed asset environment, materialization ownership, drift detection and reconcile model;
 - `assets/knowledge-lifecycle/documentation-lifecycle-layers.md` отвечает только за concrete `knowledge-lifecycle asset` `document-driven-development`;
 - `assets/project-context-entry-system/index.md` отвечает только за concrete `project-context-entry-system asset`, reusable file set и template package для project context entry layer;

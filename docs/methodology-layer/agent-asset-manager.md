@@ -130,6 +130,10 @@ The manager should support installable packages for asset types such as:
 - `agent-role pack`;
 - `reference pack`.
 
+## Relationship to manual connection mode
+
+До появления инструмента подключение ассета выполняется вручную по процедуре [`asset-connection.md`](asset-connection.md): клонирование package source, pointer-запись потребителя, материализация экземпляра и фиксация effective commit. Manager позже автоматизирует именно эти шаги и эту модель владения, а не заменяет её другой.
+
 ## Relationship to project context
 
 Project-local context entry points are defined by [`project-context-entry-system`](./assets/project-context-entry-system/index.md).
